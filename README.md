@@ -57,22 +57,19 @@ cd Student-Placement-Management-System
 
 3. Create the data directory if it does not exist:
 
-```bash
 mkdir data
-```
 
-4. Compile the Java files:
+4. Create the output directory:
 
-```bash
+mkdir out
+
+5. Compile the Java files:
+
 javac -d out src/*.java
-```
 
-5. Run the application:
+6. Run the application:
 
-```bash
 java -cp out Main
-```
-
 ## Learning Outcomes
 
 This project demonstrates practical implementation of:
